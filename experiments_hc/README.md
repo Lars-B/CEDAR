@@ -10,7 +10,7 @@ Data is taken from the datasets used in the Phylo2Vec paper, as given in the dat
 - <a href="https://github.com/neherlab/treetime_examples/blob/master/data/h3n2_na/h3n2_na_20.fasta">h3n2_na dataset</a> (19 taxa, 1,407nt sequences)  
 - <a href="https://github.com/KlausVigo/phangorn/blob/main/data/yeast.RData">yeast dataset</a> (8 taxa, 127,018nt sequences)  
 
-```
+```bash
 experiments_hc > date
 Thu Oct  2 18:45:45 PDT 2025
 experiments_hc > cd data
@@ -42,7 +42,8 @@ until the maximum number of iterations is reached or the patience counter is 0
 ## Experiments
 
 For each dataset, we run 10 hill-climbing explorations with a random starting tree.
-```
+
+```bash
 experiments_hc > sed 's/DATASET/zika/g' run_template.sh > run_zika.sh
 experiments_hc > sed 's/DATASET/fluA/g' run_template.sh > run_fluA.sh
 experiments_hc > sed 's/DATASET/h3n2_na_20/g' run_template.sh > run_h3n2_na_20.sh
@@ -61,7 +62,8 @@ For each dataset `DATASET` we compute several files:
 - `results/<DATASET>/<DATASET>_best_trees.treevec`: last tree of each run in TreeVec format;  
 - `results/<DATASET>/<DATASET>_HOP.dist`: pairwise HOP similarity between trees above.
 - `results/<DATASET>/<DATASET>_RF.dist`: pairwise normalized Robinson-Foulds distance between trees above.	
-```
+
+```bash
 experiments_hc > ./summary.sh fluA
 experiments_hc > ./summary.sh h3n2_na_20
 experiments_hc > ./summary.sh zika
