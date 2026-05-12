@@ -169,7 +169,7 @@ def _hill_climbing(
     - first_tree (TreeVec): starting tree
     - rng (Generator): numpy random number generator
     - tol (float): tolerance used to define a stopping criterion
-    - max_patience (int): maximum number of iterations of rordering leaves
+    - max_patience (int): maximum number of iterations of reordering leaves
     - max_nb_iterations (int): maximum number of iterations
     - out_file_path (str): path of the file where all explored trees are recorded
       together with their likelihood score
